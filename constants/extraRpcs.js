@@ -6200,6 +6200,10 @@ export const extraRpcs = {
   },
   8453: {
     rpcs: [
+      { url: "https://base-public-rpc.gallonconnor2.workers.dev",
+        tracking: "none",
+        trackingDetails: privacyStatement.cloudflare,
+      },
       {
         url: "https://xrpc.cl/base",
         tracking: "none",
